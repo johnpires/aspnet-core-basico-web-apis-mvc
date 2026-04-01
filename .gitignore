@@ -1,0 +1,77 @@
+## .NET / ASP.NET Core .gitignore
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Core
+wwwroot/lib/
+
+# Publish
+publish/
+PublishProfiles/
+
+# dotnet tool
+.config/dotnet-tools.json
+
+# User secrets (NUNCA commite!!)
+**/Properties/PublishProfiles/
+**/Properties/ServiceDependencies/
+
+# Secrets
+*.pfx
+*.p12
+appsettings.Local.json
+appsettings.*.local.json
+secrets.json
+
+# Relatórios de cobertura
+coverage/
+coverage.json
+*.coverage
+*.coveragexml
+TestResults/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
